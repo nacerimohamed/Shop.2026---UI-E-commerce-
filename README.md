@@ -9,7 +9,9 @@
 <p align="center">
   <img src="https://via.placeholder.com/800x400/667eea/ffffff?text=React+Dashboard+Pro" alt="Dashboard Preview" width="800"/>
 </p>
+## 📸 UI Preview
 
+![UI Screenshot](Capture.PNG)
 ---
 
 ## 📋 Table des Matières
