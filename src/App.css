@@ -1,0 +1,40 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Toast personnalisé */
+.toast-success {
+  background: var(--success) !important;
+  color: white !important;
+  font-weight: 500 !important;
+  border-radius: var(--radius) !important;
+}
+
+.toast-error {
+  background: var(--danger) !important;
+  color: white !important;
+  font-weight: 500 !important;
+  border-radius: var(--radius) !important;
+}
+
+/* Loading state */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1rem;
+}
+
+.loading-text {
+  color: var(--gray-600);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
