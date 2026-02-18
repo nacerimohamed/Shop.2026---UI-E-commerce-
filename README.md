@@ -1,99 +1,88 @@
-# 🛍️ Shop.2026 - E-commerce Moderne avec React
+# 🚀 React Dashboard Pro
 
-Une application e-commerce complète et moderne construite avec React.
+[![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
+[![React Router](https://img.shields.io/badge/React_Router-6.8.0-CA4245?style=for-the-badge&logo=react-router)](https://reactrouter.com/)
+[![Recharts](https://img.shields.io/badge/Recharts-2.7.2-22b5bf?style=for-the-badge&logo=chart.js)](https://recharts.org/)
+[![Lucide Icons](https://img.shields.io/badge/Lucide_Icons-0.263.1-F56565?style=for-the-badge&logo=lucide)](https://lucide.dev/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
-## ✨ Fonctionnalités
+<p align="center">
+  <img src="https://via.placeholder.com/800x400/667eea/ffffff?text=React+Dashboard+Pro" alt="Dashboard Preview" width="800"/>
+</p>
 
-- 🏠 **Page d'accueil** avec héros animé et sections de produits
-- 🛒 **Catalogue de produits** avec filtres (catégories, marques, prix)
-- 🔍 **Recherche de produits** en temps réel
-- 📦 **Pages produit détaillées** avec produits similaires
-- 🛍️ **Panier d'achat** avec gestion des quantités
-- 💳 **Processus de paiement** en 3 étapes
-- 📱 **Design responsive** pour tous les écrans
-- 🎨 **Animations fluides** avec Framer Motion
-- 🔔 **Notifications toast** pour les actions utilisateur
+---
 
-## 🚀 Technologies utilisées
+## 📋 Table des Matières
 
-- React 18
-- React Router 6
-- Context API (gestion d'état)
-- Framer Motion (animations)
-- React Hot Toast (notifications)
-- React Icons (icônes)
-- CSS pur (pas de frameworks)
+- [✨ Aperçu](#-aperçu)
+- [🚀 Fonctionnalités](#-fonctionnalités)
+- [📦 Installation](#-installation)
+- [⚙️ Configuration](#️-configuration)
+- [📁 Structure du Projet](#-structure-du-projet)
+- [🎨 Personnalisation](#-personnalisation)
+- [📊 Pages et Composants](#-pages-et-composants)
+- [🌐 Déploiement](#-déploiement)
+- [🤝 Contribution](#-contribution)
+- [📄 Licence](#-licence)
 
-## 📁 Structure du projet
-```
-ecommerce-app/
-├── public/
-├── src/
-│ ├── components/ # Composantsréutilisables
-│ ├── pages/ # Pages de l'application
-│ ├── context/ # Contextes React
-│ ├── data/ # Données simulées
-│ ├── styles/ # Fichiers CSS
-│ ├── App.jsx
-│ └── index.js
-├── package.json
-└── README.md
-```
-text
+---
 
-## 🛠️ Installation
+## ✨ Aperçu
 
-1. **Cloner le dépôt**
+**React Dashboard Pro** est une interface d'administration moderne, responsive et personnalisable avec animations fluides et architecture modulaire.
+
+### 🎯 Objectifs
+
+- ✅ Interface moderne et professionnelle  
+- ✅ Design responsive  
+- ✅ Animations fluides  
+- ✅ Code modulaire  
+- ✅ Performance optimisée  
+- ✅ Accessibilité  
+
+---
+
+## 🚀 Fonctionnalités
+
+### 📊 Dashboard
+- Statistiques en temps réel  
+- Graphiques interactifs  
+- Activités récentes  
+- Responsive design  
+
+### 📈 Analytics
+- Graphiques multiples  
+- Métriques avancées  
+- Tableau performance  
+- Filtres temporels (future)  
+
+### ⚙️ Settings
+- Profil utilisateur  
+- Notifications  
+- Sécurité (mot de passe / 2FA)  
+- Thème clair / sombre  
+- Langue  
+
+### 🎨 Design Features
+- Sidebar animée  
+- Mode dark/light  
+- Tooltips dynamiques  
+- Scrollbar custom  
+- Hover animations  
+
+---
+
+## 📦 Installation
+
+### Prérequis
+- Node.js v14+  
+- npm ou yarn  
+
+### Installation
+
 ```bash
-git clone https://github.com/ton-username/ecommerce-app.git
-cd ecommerce-app
-```
-Installer les dépendances
-
-```bash
+git clone https://github.com/nacerimohamed/react-dashboard-pro.git
+cd react-dashboard-pro
 npm install
-```
-Lancer l'application
-
-```bash
 npm start
-```
-Ouvrir dans le navigateur
 
-http://localhost:3000
-📦 Build pour production
-```bash
-npm run build
-```
-## 🎯 Fonctionnalités détaillées
-🔍 Filtres avancés
-- Par catégorie
-
-- Par marque
-
-- Par fourchette de prix
-
-- Tri multiple (prix, note, nom)
-
-## 🛒 Gestion du panier
-- Ajout/retrait de produits
-
-- Modification des quantités
-
-- Persistance dans localStorage
-
-- Récapitulatif en temps réel
-
-## 💳 Paiement sécurisé
-Processus en 3 étapes
-
-Validation des champs
-
-Récapitulatif de commande
-
-## 📱 Responsive
-- Design adaptatif
-
-- Menu mobile
-
-- Grilles flexibles

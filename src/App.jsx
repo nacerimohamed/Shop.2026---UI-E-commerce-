@@ -1,43 +1,27 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
-import { Toaster } from 'react-hot-toast';
-import { CartProvider } from './context/CartContext';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import Cart from './components/Cart';
-import Home from './pages/Home';
-import Products from './pages/Products';
-import ProductDetails from './pages/ProductDetails';
-import Checkout from './pages/Checkout';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Dashboard from './components/Dashboard';
+import Sidebar from './components/Sidebar';
+import Header from './components/Header';
+import Analytics from './components/Analytics';
+import Settings from './components/Settings';
 import './App.css';
 
 function App() {
   return (
-    <CartProvider>
+    <Router>
       <div className="app">
-        <Navbar />
-        <Cart />
-        <main className="main-content">
+        <Sidebar />
+        <div className="main-content">
+          <Header />
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/products" element={<Products />} />
-            <Route path="/product/:id" element={<ProductDetails />} />
-            <Route path="/checkout" element={<Checkout />} />
+            <Route path="/" element={<Dashboard />} />
+            <Route path="/analytics" element={<Analytics />} />
+            <Route path="/settings" element={<Settings />} />
           </Routes>
-        </main>
-        <Footer />
-        <Toaster 
-          position="bottom-right"
-          toastOptions={{
-            duration: 3000,
-            style: {
-              background: '#363636',
-              color: '#fff',
-            },
-          }}
-        />
+        </div>
       </div>
-    </CartProvider>
+    </Router>
   );
 }
 
